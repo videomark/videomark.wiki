@@ -1,0 +1,101 @@
+# Web VideoMark Wiki
+
+[Web VideoMark プロジェクト](https://vm.webdino.org/) に関するドキュメント共有のための Wiki です。
+実装コード自体に関しては各リポジトリの README などを参照してください。
+
+-----
+## 全般的な注意
+### タブレットでの計測について
+タブレットで計測する場合は Web VideoMark ブラウザに以下の設定をしておくとよい
+- データセーバー = オフ
+- サイトの設定 -=> すべてのサイト => メディア => 自動再生 = オン
+
+
+-----
+## Paravi
+- 自動再生をオンにして、プレイリスト (タイトル) 最初の動画から再生すればそのリストの動画を順次連続再生可能だが、無限ループ再生やランダム再生する機能は無い。
+- 有料サービスであり、アカウントあたりに同時視聴できるのは 1 クライアント限定となっていることに注意
+- ボランティアとして計測する際には無料で視聴可能な動画を対象として計測することも可能
+- DRM (WideVine) を使っているため再生環境が限定されることにも注意 (例えば Mac で外部ディスプレイ利用時には再生できない)
+- プレイヤー実装の違いがあり、海外ドラマ動画での計測は現時点 (2019/02) でサポートしていないことに注意
+
+### 無料動画のプレイリスト
+* ピーチ医者植田もも子のParavi大好き!! https://www.paravi.jp/title/32120
+  * 2 分程度の動画が 30 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/32119
+* ピーチ医者植田もも子のSICK'S大好き!! https://www.paravi.jp/title/19012
+  * 2 分程度の動画が 87 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/19011
+* パパパパパビ！ https://www.paravi.jp/title/21243
+  * 25 分程度の動画が 15 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/21242
+
+### 有料で短めの動画のプレイリスト
+* パラビジネス 2 分で経済を面白く https://www.paravi.jp/title/31924
+  * 1-2 分の動画が 300 以上。古い動画から自動再生させるのはこちらから: https://www.paravi.jp/watch/38679
+* MJMJ 会議 by NIKKEI https://www.paravi.jp/title/24472
+  * 15 分の動画が 31 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/24471
+
+
+-----
+## TVer
+- 無料で視聴可能だが動画は 1 週間で削除されるため、決まった動画でずっと計測を続けることが出来ない
+- プレイリストなどの連続自動再生機能が無い (古い動画は放送局毎の有料サービスへの誘導になっている) ため、自動計測をするなら外部からブラウザを自動操作するなどする必要がある
+- プレイヤー実装の違いがあり、フジテレビ系列の動画での計測は現時点 (2019/02) でサポートしていないことに注意
+
+-----
+## YouTube
+- 多数の動画を含むプレイリストを使って再生すると連続計測が可能。
+- PC 版であればプレイリストの無限ループ再生やランダム再生も可能だがモバイル版では出来ないことに注意
+- 8K, VR, AV1, ハイレゾ音声などの動画もあるが、計測環境の制約 (画面解像度不足や性能不足) や QoE 計算モデルに於ける制約 (FullHD までの動画を想定したモデル) には注意
+
+### レッサーパンダ プレイリスト
+- **[レッサーパンダ（西山動物園） by 鯖江市 - 61 videos](https://www.youtube.com/playlist?list=PLAAgARRin6zZUtpGa32KPLOJyQ_ljkYuw)**
+- **[レッサーパンダ Red Panda by cattail Sapporo (円山動物園？) - 651 videos](https://www.youtube.com/watch?v=qMAskM8C2ls&list=PLPbt9IPyAQEwX8zqJFRYHbtM3RwwIMTZf)**
+- [Popular Videos - Chiba Zoological Park & Futa by Chiba Zoological Park - Topic - 62 videos](https://www.youtube.com/playlist?list=PLB074yrXvY8ncuuOvkVythIXY41uxlyIE)
+- [Red Panda~レッサーパンダ（円山動物園2010）- 62 videos](https://www.youtube.com/playlist?list=PL220148BB2A722D3E)
+- [Red Panda Baby 赤ちゃんレッサーパンダ 2014 - 95 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDsx64SAvMvUtocaoor8VkjE)
+- [Red Panda Cub 2016 レッサーパンダ 生後3ヶ月〜 - 59 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDvvhdM4WsudGOFy-ApX7IFT)
+
+### 4K 高解像度動画サンプル
+- Panasonic 4K Japan シリーズ https://www.youtube.com/user/Panasonic4KJapan
+  - 4K VIERA デフォルトで入っているアプリで再生するコンテンツなので動画品質は確実
+  - 大阪編 https://www.youtube.com/watch?v=UVKgygt9gIg
+- 4K tokyo (Ultra HD)【絶景夜景】東京のリアル都市風景。 4K動画素材集4KH801グランモーション　メトロポリス4K映像全再生 https://www.youtube.com/watch?v=eggR4dKQR_w
+  - 4K VIERA のデモ用に Panasonic 社員がサンプルとして再生することが多かったもの
+- Final Fantasy XV: Windows Edition Official Reveal Trailer (in 4K) https://www.youtube.com/watch?v=ZFFmieoN-DM
+  - ゲーム系のオフィシャル動画サンプル
+- ITALY top tourist destinations, 4k Ultra HD Stock Video Footage https://www.youtube.com/watch?v=rkby8QrWMhs
+- Amazing 4k flowers 3840x2160p (Testfootage, Demomaterial) https://www.youtube.com/watch?v=Tz6RxJtS8Kc
+- Road to Machu Picchu - Peru in 4K https://www.youtube.com/watch?v=Zk9J5xnTVMA
+
+### 8K 高解像度動画サンプル
+- マシン側の性能不足でフレームドロップやストールが多発する場合があるので注意
+- 8K in Japan https://www.youtube.com/watch?v=m1jY2VLCRmY
+- Japan Night Aerials in 8K https://www.youtube.com/watch?v=6k7a8bw451M 
+
+### テスト用動画
+- 長時間連続再生動画サンプル: https://www.youtube.com/watch?v=io85zAxiA0E
+  - 再生位置が 4byte into 型の上限 2147483647(ms) = 24.9(日) を越えている例
+- THE LONGEST VIDEO ON YOUTUBE - 596.5 HOURS: https://www.youtube.com/watch?v=04cF1m6Jxu8
+  - QoE 計算サーバ同様に時間 (ms) を Int で表現したときの最大長に該当する
+- and more...
+
+
+
+### YouTube の Representaion List 確認
+YouTube はコンソールに書きを貼り付けると用意されている Representation リストが得られる
+```
+if (document.querySelector('#movie_player').getVideoData) {
+  videoid = document.querySelector('#movie_player').getVideoData().video_id;
+} else if (document.getElementById("movie_player").getPlayerResponse) {
+  videoid = document.getElementById("movie_player").getPlayerResponse().videoDetails.videoId;
+} else if (getPlayer) {
+  videoid = getPlayer().getVideoData().video_id;
+} 
+
+info = await (await fetch("https://www.youtube.com/get_video_info?video_id="+videoid)).text()
+adaptiveFmts = decodeURIComponent(info.split("&").filter(str => str.startsWith("adaptive_fmts=")).map(str => str.substring("adaptive_fmts=".length))).split(",")
+itagList = adaptiveFmts.map(fmt => fmt.split("&").filter(str => str.startsWith("itag="))[0]).map(str => str.substring("itag=".length))
+bitrateList = adaptiveFmts.map(fmt => fmt.split("&").filter(str => str.startsWith("bitrate="))[0]).map(str => str.substring("bitrate=".length))
+sizeList = adaptiveFmts.map(fmt => fmt.split("&").filter(str => str.startsWith("size="))[0]).filter(v => v).map(str => str.substring("size=".length))
+fpsList = adaptiveFmts.map(fmt => fmt.split("&").filter(str => str.startsWith("fps="))[0]).filter(v => v).map(str => str.substring("fps=".length))
+console.log(itagList, bitrateList, sizeList, fpsList)
+```

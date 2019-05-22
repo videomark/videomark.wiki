@@ -50,8 +50,7 @@
 ### 短い動画のサンプル
 - どうぶつピース https://tver.jp/search/catchup?keyword=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%83%94%E3%83%BC%E3%82%B9
   - 5 分程度の実写動画
-- ぼのぼの (ショートアニメ) https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE
-  - 5 分程度のアニメ
+- ぐでたま（あさチャン！） https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE - 2 分半程度のアニメ
 - 相席食堂 https://tver.jp/search/catchup?keyword=%E7%9B%B8%E5%B8%AD%E9%A3%9F%E5%A0%82
   - CM30秒 + 本編1分半くらいで短い
 
@@ -60,6 +59,12 @@
 - YOUは何しに日本へ？ https://tver.jp/feature/f0010426
   - 2019/12/31 まで配信されている 10 分前後の動画
   - シリーズ連続視聴できると良いのだがそのような機能は無い...
+
+### フジテレビ動画
+今のところ計測対象ではないが計測しやすそうな動画のメモ
+- ぼのぼの (ショートアニメ) https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE
+  - 5 分程度のアニメで良いがフジテレビなので計測不可
+
 
 -----
 ## YouTube

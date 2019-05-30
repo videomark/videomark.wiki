@@ -80,6 +80,10 @@
 - [Red Panda Baby 赤ちゃんレッサーパンダ 2014 - 95 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDsx64SAvMvUtocaoor8VkjE)
 - [Red Panda Cub 2016 レッサーパンダ 生後3ヶ月〜 - 59 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDvvhdM4WsudGOFy-ApX7IFT)
 
+### 4K/8K 動画プレイリスト
+- 4K/8K Videos Playlist https://www.youtube.com/playlist?list=PLY-M-dfKubpdXewUVcS4PK19A9rPBNorc
+  - 4K/8K 動画が 1000 本以上あり高解像度動画で多数テストするのに適する
+
 ### 4K 高解像度動画サンプル
 - Panasonic 4K Japan シリーズ https://www.youtube.com/user/Panasonic4KJapan
   - 4K VIERA デフォルトで入っているアプリで再生するコンテンツなので動画品質は確実

@@ -86,9 +86,11 @@
 - Japan Geographic 4k https://www.youtube.com/playlist?list=PLcdSLmgJT6cIqL-5bSSzuj_HEiS-sQQ0c
   - 日本の風景の 4K 動画が 278 本あるプレイリスト。動画の長さは 2〜30 分ぐらいと幅広いものが混在。
 - 4K ART Motion Backgrounds https://www.youtube.com/playlist?list=PLoJ1QVW2Xa7T5jYN-TacLhKFowYrkjeTx
-  - 2-3 分くらいまでの 4K CG 動画を 300 本程度含むプレイリスト
+  - 4K CG 動画を 300 本程度含むプレイリスト。2-3 分くらいが中心だが 30 秒や 15 分といったものもあり。
 - 4K/8K Videos Playlist https://www.youtube.com/playlist?list=PLY-M-dfKubpdXewUVcS4PK19A9rPBNorc
   - 4K/8K 動画が 1000 本以上あるプレイリスト。但しフォーマットは 4K/8K/HDR など様々だし動画の長さも統一性はない
+- Countdown Timer - Clean Simple Minimalist - 4K https://www.youtube.com/playlist?list=PLRGnyEKu-Ubij73LTFvjBthdAnGxU9PC9
+  - 解像度は 4K だが超シンプルな映像で低ビットレートなサンプルとなるカウントダウンタイマー動画リスト
 
 ### 4K 高解像度動画サンプル
 - Panasonic 4K Japan シリーズ https://www.youtube.com/user/Panasonic4KJapan

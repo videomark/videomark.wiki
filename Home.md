@@ -81,8 +81,14 @@
 - [Red Panda Cub 2016 レッサーパンダ 生後3ヶ月〜 - 59 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDvvhdM4WsudGOFy-ApX7IFT)
 
 ### 4K/8K 動画プレイリスト
+- 4K Japan https://www.youtube.com/playlist?list=PLFhCqcC7Fy5jxIFv_WlbUV-oVncq7_dVe
+  - 日本の風景などの 4K 動画を 500 本以上集めたプレイリスト。短いもの中心だが 1 分以下から 1 時間以上まで幅広く混在
+- Japan Geographic 4k https://www.youtube.com/playlist?list=PLcdSLmgJT6cIqL-5bSSzuj_HEiS-sQQ0c
+  - 日本の風景の 4K 動画が 278 本あるプレイリスト。動画の長さは 2〜30 分ぐらいと幅広いものが混在。
+- 4K ART Motion Backgrounds https://www.youtube.com/playlist?list=PLoJ1QVW2Xa7T5jYN-TacLhKFowYrkjeTx
+  - 2-3 分くらいまでの 4K CG 動画を 300 本程度含むプレイリスト
 - 4K/8K Videos Playlist https://www.youtube.com/playlist?list=PLY-M-dfKubpdXewUVcS4PK19A9rPBNorc
-  - 4K/8K 動画が 1000 本以上あり高解像度動画で多数テストするのに適する
+  - 4K/8K 動画が 1000 本以上あるプレイリスト。但しフォーマットは 4K/8K/HDR など様々だし動画の長さも統一性はない
 
 ### 4K 高解像度動画サンプル
 - Panasonic 4K Japan シリーズ https://www.youtube.com/user/Panasonic4KJapan

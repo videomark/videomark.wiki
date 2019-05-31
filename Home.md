@@ -75,7 +75,6 @@
 ### レッサーパンダ プレイリスト
 - **[レッサーパンダ（西山動物園） by 鯖江市 - 61 videos](https://www.youtube.com/playlist?list=PLAAgARRin6zZUtpGa32KPLOJyQ_ljkYuw)**
 - **[レッサーパンダ Red Panda by cattail Sapporo (円山動物園？) - 651 videos](https://www.youtube.com/watch?v=qMAskM8C2ls&list=PLPbt9IPyAQEwX8zqJFRYHbtM3RwwIMTZf)**
-- [Popular Videos - Chiba Zoological Park & Futa by Chiba Zoological Park - Topic - 62 videos](https://www.youtube.com/playlist?list=PLB074yrXvY8ncuuOvkVythIXY41uxlyIE)
 - [Red Panda~レッサーパンダ（円山動物園2010）- 62 videos](https://www.youtube.com/playlist?list=PL220148BB2A722D3E)
 - [Red Panda Baby 赤ちゃんレッサーパンダ 2014 - 95 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDsx64SAvMvUtocaoor8VkjE)
 - [Red Panda Cub 2016 レッサーパンダ 生後3ヶ月〜 - 59 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDvvhdM4WsudGOFy-ApX7IFT)

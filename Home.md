@@ -49,11 +49,12 @@ short url of this page: https://urls.jp/vmw
 - 10 分以内の動画 https://tver.jp/short
 
 ### 短い動画のサンプル
+- 日本全国ごちそう散歩 https://tver.jp/search/catchup?keyword=%E3%81%94%E3%81%A1%E3%81%9D%E3%81%86%E6%95%A3%E6%AD%A9
+  - 2〜3 分の短い実写動画
 - どうぶつピース https://tver.jp/search/catchup?keyword=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%83%94%E3%83%BC%E3%82%B9
   - 5 分程度の実写動画
-- ぐでたま（あさチャン！） https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE - 2 分半程度のアニメ
-- 相席食堂 https://tver.jp/search/catchup?keyword=%E7%9B%B8%E5%B8%AD%E9%A3%9F%E5%A0%82
-  - CM30秒 + 本編1分半くらいで短い
+- ぐでたま（あさチャン！） https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE
+  - 2 分半程度のアニメ
 
 ### 長期間配信動画サンプル
 - 配信オリジナルなどのラベルがついている動画は長期間配信されていることが多い

@@ -74,11 +74,16 @@ short url of this page: https://urls.jp/vmw
 - 8K, VR, AV1, ハイレゾ音声などの動画もあるが、計測環境の制約 (画面解像度不足や性能不足) や QoE 計算モデルに於ける制約 (FullHD までの動画を想定したモデル) には注意
 
 ### レッサーパンダ プレイリスト
-- **[レッサーパンダ（西山動物園） by 鯖江市 - 61 videos](https://www.youtube.com/playlist?list=PLAAgARRin6zZUtpGa32KPLOJyQ_ljkYuw)**
-- **[レッサーパンダ Red Panda by cattail Sapporo (円山動物園？) - 651 videos](https://www.youtube.com/watch?v=qMAskM8C2ls&list=PLPbt9IPyAQEwX8zqJFRYHbtM3RwwIMTZf)**
+- **[レッサーパンダ Red Panda by cattail Sapporo (円山動物園？) - 704 videos](https://www.youtube.com/watch?v=WYYJXU7VHiw&list=PLPbt9IPyAQEwX8zqJFRYHbtM3RwwIMTZf)**
+  - 大量の FullHD レッサーパンダ動画のプレイリスト
+- [レッサーパンダ（西山動物園） by 鯖江市 - 61 videos](https://www.youtube.com/playlist?list=PLAAgARRin6zZUtpGa32KPLOJyQ_ljkYuw)
+  - 鯖江市公式チャンネルなのは良いが、解像度混在で低解像度動画であることに注意
 - [Red Panda~レッサーパンダ（円山動物園2010）- 62 videos](https://www.youtube.com/playlist?list=PL220148BB2A722D3E)
+  - 480p の低解像度動画であることに注意
 - [Red Panda Baby 赤ちゃんレッサーパンダ 2014 - 95 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDsx64SAvMvUtocaoor8VkjE)
+  - 480p の低解像度動画であることに注意
 - [Red Panda Cub 2016 レッサーパンダ 生後3ヶ月〜 - 59 videos](https://www.youtube.com/playlist?list=PLdI95HU5_VDvvhdM4WsudGOFy-ApX7IFT)
+  - 解像度混在で低解像度動画が含まれていることに注意
 
 ### 4K/8K 動画プレイリスト
 - 4K Japan https://www.youtube.com/playlist?list=PLFhCqcC7Fy5jxIFv_WlbUV-oVncq7_dVe

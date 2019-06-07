@@ -104,6 +104,7 @@ short url of this page: https://urls.jp/vmw
   - 大阪編 https://www.youtube.com/watch?v=UVKgygt9gIg
 - **おすすめ京都動画 by 京都4K動画 https://www.youtube.com/playlist?list=PLBxFI88bfvXgdCKxmectubjsI27ZbZN8A**
   - 京都各地の景色を 4K 動画で撮影されたもの。個人によるものだがよくできていて良いサンプル
+  - レッサーパンダ 京都市動物園 https://www.youtube.com/watch?v=psQUVxBsfEs
 - 4K tokyo (Ultra HD)【絶景夜景】東京のリアル都市風景。 4K動画素材集4KH801グランモーション　メトロポリス4K映像全再生 https://www.youtube.com/watch?v=eggR4dKQR_w
   - 4K VIERA のデモ用に Panasonic 社員がサンプルとして再生することが多かったもの
 - Final Fantasy XV: Windows Edition Official Reveal Trailer (in 4K) https://www.youtube.com/watch?v=ZFFmieoN-DM

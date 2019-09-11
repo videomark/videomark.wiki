@@ -42,31 +42,25 @@ short url of this page: https://urls.jp/vmw
 - プレイヤー実装の違いがあり、フジテレビ系列の動画での計測は現時点 (2019/02) でサポートしていないことに注意
 
 ### 動画一覧
-- ランキング https://tver.jp/ranking/
+- [ランキング](https://tver.jp/ranking/)
   - TVer ユーザは決まったドラマを 1 話だけ見に来るユーザが多く、ドラマが上位を占める
   - 視聴数の多い動画で計測すると同じ動画のサンプルが集まりやすい
-- 番組一覧 https://tver.jp/search/
-- 10 分以内の動画 https://tver.jp/short
+- [番組一覧](https://tver.jp/search/) / [10 分以内の動画](https://tver.jp/short)
 
 ### 短い動画のサンプル
-- 日本全国ごちそう散歩 https://tver.jp/search/catchup?keyword=%E3%81%94%E3%81%A1%E3%81%9D%E3%81%86%E6%95%A3%E6%AD%A9
-  - 2〜3 分の短い実写動画
-- どうぶつピース https://tver.jp/search/catchup?keyword=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%83%94%E3%83%BC%E3%82%B9
-  - 5 分程度の実写動画
-- ぐでたま（あさチャン！） https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE
-  - 2 分半程度のアニメ
+- [テレビ朝日: 日本全国ごちそう散歩])https://tver.jp/search/catchup?keyword=%E3%81%94%E3%81%A1%E3%81%9D%E3%81%86%E6%95%A3%E6%AD%A9) - 2〜3 分の短い実写動画
+- [TBS] ぐでたま（あさチャン！）](https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE) - 2 分半程度のアニメ
+- [NHK: 今日の料理ビギナーズ](https://tver.jp/search/catchup?keyword=%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E6%96%99%E7%90%86) - 5 分弱の実写動画
+- [NHK: Nスペ 5min.](https://tver.jp/search/catchup?keyword=N%E3%82%B9%E3%83%9A) - 5 分程度の実写動画
+- [テレビ東京: どうぶつピース](https://tver.jp/search/catchup?keyword=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%83%94%E3%83%BC%E3%82%B9) - 5 分程度の実写動画
 
 ### 長期間配信動画サンプル
 - 配信オリジナルなどのラベルがついている動画は長期間配信されていることが多い
-- YOUは何しに日本へ？ https://tver.jp/feature/f0010426
-  - 2019/12/31 まで配信されている 10 分前後の動画
-  - シリーズ連続視聴できると良いのだがそのような機能は無い...
+- [テレビ東京: YOUは何しに日本へ？](https://tver.jp/feature/f0010426) - 2019/12/31 まで配信されている 10 分前後の動画
 
 ### フジテレビ動画
 今のところ計測対象ではないが計測しやすそうな動画のメモ
-- ぼのぼの (ショートアニメ) https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE
-  - 5 分程度のアニメで良いがフジテレビなので計測不可
-
+- [フジテレビ: ぼのぼの (ショートアニメ)](https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE) - 5 分程度のアニメ。フジテレビなので計測不可
 
 -----
 ## YouTube

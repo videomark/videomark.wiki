@@ -41,10 +41,9 @@ short url of this page: https://urls.jp/vmw
 - プレイヤー実装の違いがあり、フジテレビ系列の動画での計測は現時点 (2019/02) でサポートしていないことに注意
 
 ### 動画一覧
-- [ランキング](https://tver.jp/ranking/)
+- [ランキング](https://tver.jp/ranking/) / [番組一覧](https://tver.jp/search/) / [10 分以内の動画](https://tver.jp/short)
   - TVer ユーザは決まったドラマを 1 話だけ見に来るユーザが多く、ドラマが上位を占める
   - 視聴数の多い動画で計測すると同じ動画のサンプルが集まりやすい
-- [番組一覧](https://tver.jp/search/) / [10 分以内の動画](https://tver.jp/short)
 
 ### 短い動画のサンプル
 - [テレビ朝日: 日本全国ごちそう散歩](https://tver.jp/search/catchup?keyword=%E3%81%94%E3%81%A1%E3%81%9D%E3%81%86%E6%95%A3%E6%AD%A9) - 2〜3 分の短い実写動画
@@ -80,44 +79,43 @@ short url of this page: https://urls.jp/vmw
   - 解像度混在で低解像度動画が含まれていることに注意
 
 ### 4K/8K 動画プレイリスト
-- 4K Japan https://www.youtube.com/playlist?list=PLFhCqcC7Fy5jxIFv_WlbUV-oVncq7_dVe
+- [4K Japan](https://www.youtube.com/playlist?list=PLFhCqcC7Fy5jxIFv_WlbUV-oVncq7_dVe)
   - 日本の風景などの 4K 動画を 500 本以上集めたプレイリスト。短いもの中心だが 1 分以下から 1 時間以上まで幅広く混在
-- Japan Geographic 4k https://www.youtube.com/playlist?list=PLcdSLmgJT6cIqL-5bSSzuj_HEiS-sQQ0c
+- [Japan Geographic 4k](https://www.youtube.com/playlist?list=PLcdSLmgJT6cIqL-5bSSzuj_HEiS-sQQ0c)
   - 日本の風景の 4K 動画が 278 本あるプレイリスト。動画の長さは 2〜30 分ぐらいと幅広いものが混在。
-- 4K ART Motion Backgrounds https://www.youtube.com/playlist?list=PLoJ1QVW2Xa7T5jYN-TacLhKFowYrkjeTx
+- [4K ART Motion Backgrounds](https://www.youtube.com/playlist?list=PLoJ1QVW2Xa7T5jYN-TacLhKFowYrkjeTx)
   - 4K CG 動画を 300 本程度含むプレイリスト。2-3 分くらいが中心だが 30 秒や 15 分といったものもあり。
-- 4K/8K Videos Playlist https://www.youtube.com/playlist?list=PLY-M-dfKubpdXewUVcS4PK19A9rPBNorc
+- [4K/8K Videos Playlist](https://www.youtube.com/playlist?list=PLY-M-dfKubpdXewUVcS4PK19A9rPBNorc)
   - 4K/8K 動画が 1000 本以上あるプレイリスト。但しフォーマットは 4K/8K/HDR など様々だし動画の長さも統一性はない
-- Countdown Timer - Clean Simple Minimalist - 4K https://www.youtube.com/playlist?list=PLRGnyEKu-Ubij73LTFvjBthdAnGxU9PC9
+- [Countdown Timer - Clean Simple Minimalist - 4K](https://www.youtube.com/playlist?list=PLRGnyEKu-Ubij73LTFvjBthdAnGxU9PC9)
   - 解像度は 4K だが超シンプルな映像で低ビットレートなサンプルとなるカウントダウンタイマー動画リスト
 
 ### 4K 高解像度動画サンプル
-- **Panasonic 4K Japan シリーズ https://www.youtube.com/user/Panasonic4KJapan**
+- **[Panasonic 4K Japan シリーズ](https://www.youtube.com/user/Panasonic4KJapan)**
   - 4K VIERA デフォルトで入っているアプリで再生するコンテンツなので動画品質は確実
   - 大阪編 https://www.youtube.com/watch?v=UVKgygt9gIg
-- **おすすめ京都動画 by 京都4K動画 https://www.youtube.com/playlist?list=PLBxFI88bfvXgdCKxmectubjsI27ZbZN8A**
+- **[おすすめ京都動画 by 京都4K動画](https://www.youtube.com/playlist?list=PLBxFI88bfvXgdCKxmectubjsI27ZbZN8A)**
   - 京都各地の景色を 4K 動画で撮影されたもの。個人によるものだがよくできていて良いサンプル
-  - レッサーパンダ 京都市動物園 https://www.youtube.com/watch?v=psQUVxBsfEs
-- 4K tokyo (Ultra HD)【絶景夜景】東京のリアル都市風景。 4K動画素材集4KH801グランモーション　メトロポリス4K映像全再生 https://www.youtube.com/watch?v=eggR4dKQR_w
+  - レッサーパンダ 京都市動物園: https://www.youtube.com/watch?v=psQUVxBsfEs
+- [4K tokyo (Ultra HD)【絶景夜景】東京のリアル都市風景。 4K動画素材集4KH801グランモーション メトロポリス4K映像全再生](https://www.youtube.com/watch?v=eggR4dKQR_w)
   - 4K VIERA のデモ用に Panasonic 社員がサンプルとして再生することが多かったもの
-- Final Fantasy XV: Windows Edition Official Reveal Trailer (in 4K) https://www.youtube.com/watch?v=ZFFmieoN-DM
+- [Final Fantasy XV: Windows Edition Official Reveal Trailer (in 4K)](https://www.youtube.com/watch?v=ZFFmieoN-DM)
   - ゲーム系のオフィシャル動画サンプル
-- ITALY top tourist destinations, 4k Ultra HD Stock Video Footage https://www.youtube.com/watch?v=rkby8QrWMhs
-- Amazing 4k flowers 3840x2160p (Testfootage, Demomaterial) https://www.youtube.com/watch?v=Tz6RxJtS8Kc
-- Road to Machu Picchu - Peru in 4K https://www.youtube.com/watch?v=Zk9J5xnTVMA
+- [ITALY top tourist destinations, 4k Ultra HD Stock Video Footage](https://www.youtube.com/watch?v=rkby8QrWMhs)
+- [Amazing 4k flowers 3840x2160p (Testfootage, Demomaterial)](https://www.youtube.com/watch?v=Tz6RxJtS8Kc)
+- [Road to Machu Picchu - Peru in 4K](https://www.youtube.com/watch?v=Zk9J5xnTVMA)
 
 ### 8K 高解像度動画サンプル
 - マシン側の性能不足でフレームドロップやストールが多発する場合があるので注意
-- 8K in Japan https://www.youtube.com/watch?v=m1jY2VLCRmY
-- Japan Night Aerials in 8K https://www.youtube.com/watch?v=6k7a8bw451M 
+- [8K in Japan](https://www.youtube.com/watch?v=m1jY2VLCRmY)
+- [Japan Night Aerials in 8K](https://www.youtube.com/watch?v=6k7a8bw451M)
 
 ### テスト用動画
-- 長時間連続再生動画サンプル: https://www.youtube.com/watch?v=io85zAxiA0E
+- [長時間連続再生動画サンプル](https://www.youtube.com/watch?v=io85zAxiA0E)
   - 再生位置が 4byte into 型の上限 2147483647(ms) = 24.9(日) を越えている例
-- THE LONGEST VIDEO ON YOUTUBE - 596.5 HOURS: https://www.youtube.com/watch?v=04cF1m6Jxu8
+- [THE LONGEST VIDEO ON YOUTUBE - 596.5 HOURS](https://www.youtube.com/watch?v=04cF1m6Jxu8)
   - QoE 計算サーバ同様に時間 (ms) を Int で表現したときの最大長に該当する
 - and more...
-
 
 
 ### YouTube の Representaion List 確認

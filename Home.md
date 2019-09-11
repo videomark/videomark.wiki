@@ -21,18 +21,18 @@ short url of this page: https://urls.jp/vmw
 - プレイヤー実装の違いがあり、海外ドラマ動画での計測は現時点 (2019/02) でサポートしていないことに注意
 
 ### 無料動画のプレイリスト
-* ピーチ医者植田もも子のParavi大好き!! https://www.paravi.jp/title/32120
-  * 2 分程度の動画が 30 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/32119
-* ピーチ医者植田もも子のSICK'S大好き!! https://www.paravi.jp/title/19012
-  * 2 分程度の動画が 87 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/19011
-* パパパパパビ！ https://www.paravi.jp/title/21243
-  * 25 分程度の動画が 15 エピソード。最初の動画はこちら: https://www.paravi.jp/watch/21242
+* [ピーチ医者植田もも子のParavi大好き!!](https://www.paravi.jp/title/32120) - 2 分程度の動画が 30 エピソード
+  * 最初の動画はこちら: https://www.paravi.jp/watch/32119
+* [ピーチ医者植田もも子のSICK'S大好き!!](https://www.paravi.jp/title/19012) - 2 分程度の動画が 87 エピソード
+  * 最初の動画はこちら: https://www.paravi.jp/watch/19011
+* [パパパパパビ！](https://www.paravi.jp/title/21243) - 25 分程度の動画が 15 エピソード
+  * 最初の動画はこちら: https://www.paravi.jp/watch/21242
 
 ### 有料で短めの動画のプレイリスト
-- [パラビジネス 2 分で経済を面白く](https://www.paravi.jp/title/31924) - 1-2 分の動画が 300 以上
-  - 連続再生用: https://www.paravi.jp/watch/38679
-- [MJMJ 会議 by NIKKEI](https://www.paravi.jp/title/24472) - 15 分の動画が 31 エピソード
-  - 連続再生用: https://www.paravi.jp/watch/24471
+- [テレビ東京: パラビジネス 2 分で経済を面白く](https://www.paravi.jp/title/31924) - 1-2 分の動画が 300 以上
+  - 最初の動画はこちら: https://www.paravi.jp/watch/32072
+- [日本経済新聞社: MJMJ 会議 by NIKKEI](https://www.paravi.jp/title/24472) - 15 分の動画が 31 エピソード
+  - 最初の動画はこちら: https://www.paravi.jp/watch/24471
 
 -----
 ## TVer

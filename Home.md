@@ -49,7 +49,7 @@ short url of this page: https://urls.jp/vmw
 
 ### 短い動画のサンプル
 - [テレビ朝日: 日本全国ごちそう散歩])https://tver.jp/search/catchup?keyword=%E3%81%94%E3%81%A1%E3%81%9D%E3%81%86%E6%95%A3%E6%AD%A9) - 2〜3 分の短い実写動画
-- [TBS] ぐでたま（あさチャン！）](https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE) - 2 分半程度のアニメ
+- [TBS ぐでたま（あさチャン！）](https://tver.jp/search/catchup?keyword=%E3%81%90%E3%81%A7%E3%81%9F%E3%81%BE) - 2 分半程度のアニメ
 - [NHK: 今日の料理ビギナーズ](https://tver.jp/search/catchup?keyword=%E3%81%8D%E3%82%87%E3%81%86%E3%81%AE%E6%96%99%E7%90%86) - 5 分弱の実写動画
 - [NHK: Nスペ 5min.](https://tver.jp/search/catchup?keyword=N%E3%82%B9%E3%83%9A) - 5 分程度の実写動画
 - [テレビ東京: どうぶつピース](https://tver.jp/search/catchup?keyword=%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%83%94%E3%83%BC%E3%82%B9) - 5 分程度の実写動画

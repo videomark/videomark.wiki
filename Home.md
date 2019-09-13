@@ -111,6 +111,8 @@ short url of this page: https://urls.jp/vmw
 - [Japan Night Aerials in 8K](https://www.youtube.com/watch?v=6k7a8bw451M)
 
 ### テスト用動画
+- [The HDR Channel](https://www.youtube.com/channel/UCve7_yAZHFNipzeAGBI5t9g)
+- [AV1 Beta Launch Playlist](https://www.youtube.com/playlist?list=PLyqf6gJt7KuHBmeVzZteZUlNUQAVLwrZS)
 - [長時間連続再生動画サンプル](https://www.youtube.com/watch?v=io85zAxiA0E)
   - 再生位置が 4byte into 型の上限 2147483647(ms) = 24.9(日) を越えている例
 - [THE LONGEST VIDEO ON YOUTUBE - 596.5 HOURS](https://www.youtube.com/watch?v=04cF1m6Jxu8)

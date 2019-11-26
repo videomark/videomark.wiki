@@ -119,12 +119,23 @@ short url of this page: https://urls.jp/vmw
   - QoE 計算サーバ同様に時間 (ms) を Int で表現したときの最大長に該当する
 - and more...
 
-### その他の無難な動画
-- [New in Chrome](https://www.youtube.com/playlist?list=PLNYkxOF6rcIDfz8XEA3loxY32tYh7CI3m) - 1080p
-- [What's New in DevTools](https://www.youtube.com/playlist?list=PLNYkxOF6rcIBDSojZWBv4QJNoT4GNYzQD)
+### その他の YouTube チャンネルやプレイリスト
+- [Best of YouTube](https://www.youtube.com/feed/guide_builder)
+- [Google](https://www.youtube.com/user/Google)
+- [Google Japan](https://www.youtube.com/user/googlejapan)
+- [Google Chrome Developers](https://www.youtube.com/user/ChromeDevelopers)
+  - [New in Chrome](https://www.youtube.com/playlist?list=PLNYkxOF6rcIDfz8XEA3loxY32tYh7CI3m) - 1080p
+  - [What's New in DevTools](https://www.youtube.com/playlist?list=PLNYkxOF6rcIBDSojZWBv4QJNoT4GNYzQD)
+- [Google Chrome](https://www.youtube.com/user/googlechrome)
+- [Mozilla](https://www.youtube.com/user/Mozilla)
+- [Firefox](https://www.youtube.com/user/firefoxchannel)
+- [Microsoft](https://www.youtube.com/user/Microsoft)
+- [IETF - Internet Engineering Task Force](https://www.youtube.com/user/ietf)
 - [Netflix Film Trailers](https://www.youtube.com/playlist?list=PLvahqwMqN4M0UXgBYznO18lSYjzRj-gT-) - 1080p
 - [Netflix Original Series Trailers](https://www.youtube.com/playlist?list=PLvahqwMqN4M1QEN4SyuXrgO3_Wf3p6gj3) - 1080p
 - [Uploads from TED](https://www.youtube.com/playlist?list=UUAuUUnT6oDeKwE6v1NGQxug) - 1080p
+- [首相官邸](https://www.youtube.com/user/kanteijp)
+- [NHK](https://www.youtube.com/user/NHKonline)
 
 ### YouTube の Representaion List 確認
 YouTube はコンソールに書きを貼り付けると用意されている Representation リストが得られる

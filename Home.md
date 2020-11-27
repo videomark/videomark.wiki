@@ -5,6 +5,14 @@ short url of this page: https://urls.jp/vmw
 実装コード自体に関しては各リポジトリの README などを参照してください。
 
 -----
+## 仕様など
+
+- Sodium ログ仕様は計測用のスクリプト sodium.js の READEM を参照
+  - https://github.com/videomark/videomark/tree/master/packages/sodium
+- Salt DB 仕様は Sodium ログからの変換ツール transformer の README を参照
+  - https://github.com/videomark/sodium-transformer
+
+-----
 ## 全般的な注意
 ### タブレットでの計測について
 タブレットで計測する場合は Web VideoMark ブラウザに以下の設定をしておくとよい

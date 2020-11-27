@@ -135,7 +135,11 @@ short url of this page: https://urls.jp/vmw
 - [NHK](https://www.youtube.com/user/NHKonline)
 
 ### YouTube の Representaion List 確認
-YouTube はコンソールに書きを貼り付けると用意されている Representation リストが得られる
+
+note: 要更新。2020/11 現在、仕様変更により得られなくなっている
+
+YouTube はコンソールに下記を貼り付けると用意されている Representation リストが得られる。但しこれはコンソールで簡単に確認するためのもので、Web VideoMark で実装している取得方法ではない (YouTube サーバに HTTP リクエスト送る処理は実装していない) ことに注意。
+
 ```
 if (document.querySelector('#movie_player').getVideoData) {
   videoid = document.querySelector('#movie_player').getVideoData().video_id;

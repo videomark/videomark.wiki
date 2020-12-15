@@ -8,6 +8,7 @@ short url of this page: https://urls.jp/vmw
 
 - サービス毎の対応状況、制限事項は Web VideoMark サイトの仕様ページを参照
   - https://vm.webdino.org/spec
+  - 各サービスに関するメモはサービス名毎のページを参照
 - Sodium ログ仕様は計測用のスクリプト sodium.js の READEM を参照
   - https://github.com/videomark/videomark/tree/master/packages/sodium
 - Salt DB 仕様は Sodium ログからの変換ツール transformer の README を参照
@@ -19,4 +20,3 @@ short url of this page: https://urls.jp/vmw
 - タブレットで計測する場合は Web VideoMark ブラウザに以下の設定をしておくとよい
   - データセーバー = オフ
   - サイトの設定 -=> すべてのサイト => メディア => 自動再生 = オン
-

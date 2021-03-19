@@ -44,7 +44,12 @@ http://bbb3d.renderfarming.net/download.html
 -----
 ## [FOD](https://fod.fujitv.co.jp/)
 
-
+- FOD 見逃し無料 https://fod.fujitv.co.jp/s/plus7/
+  - 適当な作品の最新話を視聴する。短い動画を試すなら以下のようなものがある:
+  - きょうのわんこ https://fod.fujitv.co.jp/s/genre/information/ser3291/ 6 分の動画
+- 各カテゴリで無料動画の絞り込みも可能
+  - FOD オリジナル - 無料 https://fod.fujitv.co.jp/s/genre/original/?s=2#navi
+  - 子どものための新型コロナウイルス予防［幼児期版］ https://fod.fujitv.co.jp/s/genre/kids/serb062/ 2,4 分の動画
 
 -----
 ## [NHK オンデマンド](https://www.nhk-ondemand.jp/)

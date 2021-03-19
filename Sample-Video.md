@@ -16,9 +16,10 @@ http://bbb3d.renderfarming.net/download.html
 - プレイヤー実装の違いがあり、海外ドラマ動画での計測は現時点 (2019/02) でサポートしていないことに注意
 
 ### 無料動画のプレイリスト
-* [パパパパパビ！](https://www.paravi.jp/title/21243) - 25 分程度の動画が 15 エピソード
-  * 最初の動画はこちら: https://www.paravi.jp/watch/21242
-* [パパパパラビ! シーズン2](https://www.paravi.jp/title/40050)
+- [パパパパパビ！](https://www.paravi.jp/title/21243) - 25 分程度の動画が 15 エピソード
+  - 最初の動画: https://www.paravi.jp/watch/21242
+- [パパパパラビ! シーズン2](https://www.paravi.jp/title/40050) - 30 分程度 3 エピソード (なぜか 14,16,18)
+  - 最初の動画: https://www.paravi.jp/watch/41710
 
 ### 有料で短めの動画のプレイリスト
 - [テレビ東京: パラビジネス 2 分で経済を面白く](https://www.paravi.jp/title/31924) - 1-2 分の動画が 300 以上

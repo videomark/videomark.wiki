@@ -54,9 +54,9 @@ http://bbb3d.renderfarming.net/download.html
 -----
 ## [NHK オンデマンド](https://www.nhk-ondemand.jp/)
 
-
-
-
+- 無料番組 https://www.nhk-ondemand.jp/share/free/
+  - 会員登録とログインをすれば無料視聴可能な動画もあるが全て期間限定配信
+  - 動作環境試験動画 https://www.nhk-ondemand.jp/share/enjoy/#chk 40 秒の試験動画はログインなしでも視聴可能
 
 
 -----

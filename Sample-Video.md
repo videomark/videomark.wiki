@@ -10,6 +10,19 @@ http://bbb3d.renderfarming.net/download.html
 -----
 ## [AbemaTV](https://abema.tv/)
 
+### ライブ配信 (テレビ)
+
+- テレビで適当なチャンネルを選択して再生する
+  - Abema NEWS https://abema.tv/now-on-air/abema-news
+  - Abema News / 緊急 https://abema.tv/now-on-air/news-plus
+  - Abema Special https://abema.tv/now-on-air/abema-special
+  - Abema Special 2 https://abema.tv/now-on-air/special-plus
+  - などなど...
+  - 視聴中は上下キーなどでのチャンネル切り替えをする度に新しい視聴として計測されることに注意
+
+### オンデマンド配信 (ビデオ)
+
+
 
 -----
 ## [Amazon Prime Video](https://www.amazon.co.jp/gp/video/storefront/)

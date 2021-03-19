@@ -30,6 +30,7 @@ http://bbb3d.renderfarming.net/download.html
 -----
 ## [Amazon Prime Video](https://www.amazon.co.jp/gp/video/storefront/)
 
+- Prime 会員見放題動画を適当に選択して試験する。長期試聴可能な短い試験用動画は不明。
 
 -----
 ## dTV

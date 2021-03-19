@@ -112,8 +112,8 @@ http://bbb3d.renderfarming.net/download.html
 -----
 ## [TWILIGHT CONCERT](http://pr.iij.ad.jp/live/)
 
-
-
+- 放送日のライブ配信のみ。
+- 放送予定の案内は https://www.iij.ad.jp/news/concert/ を参照
 
 -----
 ## [YouTube](https://www.youtube.com/)
@@ -195,9 +195,16 @@ http://bbb3d.renderfarming.net/download.html
 -----
 ## [ニコニコ動画](https://www.nicovideo.jp/video_top)
 
+いっぱいある。適当に再生する。計測中にコメントの表示などをオンにしておく必要はない。
+
+### レッサーパンダ動画
+- 雪でおおはしゃぎなレッサーパンダ【アメリカ】 https://www.nicovideo.jp/watch/sm25631363
+- レッサーパンダの聖地・西山動物園のすゝめ https://www.nicovideo.jp/watch/sm38444059
 
 -----
 ## [ニコニコ生放送](https://live.nicovideo.jp/)
+
+いっぱいある。適当に再生する。
 
 
 

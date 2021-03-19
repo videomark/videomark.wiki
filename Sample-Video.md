@@ -206,5 +206,7 @@ http://bbb3d.renderfarming.net/download.html
 
 いっぱいある。適当に再生する。
 
+### 公式チャンネル
 
+- ニコニコニュース実況 https://live.nicovideo.jp/watch/lv330997357
 

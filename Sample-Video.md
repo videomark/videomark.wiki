@@ -17,7 +17,8 @@ http://bbb3d.renderfarming.net/download.html
 
 ### 無料動画のプレイリスト
 - [パパパパパビ！](https://www.paravi.jp/title/21243) - 25 分程度の動画が 15 エピソード
-  - 最初の動画: https://www.paravi.jp/watch/21242
+  - 最初の動画: https://www.paravi.jp/watch/21242 - 公開終了
+  - 2話目の動画: https://www.paravi.jp/watch/21244
 - [パパパパラビ! シーズン2](https://www.paravi.jp/title/40050) - 30 分程度 3 エピソード (なぜか 14,16,18)
   - 最初の動画: https://www.paravi.jp/watch/41710
 

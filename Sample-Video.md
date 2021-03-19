@@ -104,8 +104,9 @@ http://bbb3d.renderfarming.net/download.html
 - [テレビ東京: YOUは何しに日本へ？](https://tver.jp/feature/f0010426) - 2019/12/31 まで配信されている 10 分前後の動画
 
 ### フジテレビ動画
-今のところ計測対象ではないが計測しやすそうな動画のメモ
-- [フジテレビ: ぼのぼの (ショートアニメ)](https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE) - 5 分程度のアニメ。フジテレビなので計測不可
+プレイヤー実装が異なるためフジテレビの動画も試験する。
+
+- [フジテレビ: ぼのぼの (ショートアニメ)](https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE) - 5 分程度のアニメ。
 
 
 -----

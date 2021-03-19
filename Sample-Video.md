@@ -33,7 +33,7 @@ http://bbb3d.renderfarming.net/download.html
 - Prime 会員見放題動画を適当に選択して試験する。長期試聴可能な短い試験用動画は不明。
 
 -----
-## dTV
+## [dTV](https://pc.video.dmkt-sp.jp/)
 
 - 1話無料作品 https://pc.video.dmkt-sp.jp/title-list/free-title
   - 適当な作品の 1 話目を視聴する。短い動画を試すなら以下のようなものがある:
@@ -42,12 +42,12 @@ http://bbb3d.renderfarming.net/download.html
   - いっぽんぽん https://pc.video.dmkt-sp.jp/title/episode/id/10026127 30 秒のシンプルアニメ
 
 -----
-## FOD
+## [FOD](https://fod.fujitv.co.jp/)
 
 
 
 -----
-## NHK オンデマンド
+## [NHK オンデマンド](https://www.nhk-ondemand.jp/)
 
 
 
@@ -55,7 +55,7 @@ http://bbb3d.renderfarming.net/download.html
 
 
 -----
-## Paravi
+## [Paravi](https://www.paravi.jp/)
 - 自動再生をオンにして、プレイリスト (タイトル) 最初の動画から再生すればそのリストの動画を順次連続再生可能だが、無限ループ再生やランダム再生する機能は無い。
 - 有料サービスであり、アカウントあたりに同時視聴できるのは 1 クライアント限定となっていることに注意
 - ボランティアとして計測する際には無料で視聴可能な動画を対象として計測することも可能
@@ -75,8 +75,9 @@ http://bbb3d.renderfarming.net/download.html
 - [日本経済新聞社: MJMJ 会議 by NIKKEI](https://www.paravi.jp/title/24472) - 15 分の動画が 31 エピソード
   - 最初の動画はこちら: https://www.paravi.jp/watch/24471
 
+
 -----
-## TVer
+## [TVer](https://tver.jp/)
 - 無料で視聴可能だが殆どの動画は 1 週間で削除されるため、決まった動画でずっと計測を続けることが出来ない
 - プレイリストなどの連続自動再生機能が無い (古い動画は放送局毎の有料サービスへの誘導になっている) ため、自動計測をするなら外部からブラウザを自動操作するなどする必要がある
 - プレイヤー実装の違いがあり、フジテレビ系列の動画での計測は現時点 (2019/02) でサポートしていないことに注意
@@ -101,15 +102,16 @@ http://bbb3d.renderfarming.net/download.html
 今のところ計測対象ではないが計測しやすそうな動画のメモ
 - [フジテレビ: ぼのぼの (ショートアニメ)](https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE) - 5 分程度のアニメ。フジテレビなので計測不可
 
------
-## TWILIGHT CONCERT
-
-
-
 
 -----
-## YouTube
-- 多数の動画を含むプレイリストを使って再生すると連続計測が可能。
+## [TWILIGHT CONCERT](http://pr.iij.ad.jp/live/)
+
+
+
+
+-----
+## [YouTube](https://www.youtube.com/)
+- プレイリストを使って再生すると連続計測が可能。
 - PC 版であればプレイリストの無限ループ再生やランダム再生も可能だがモバイル版では出来ないことに注意
 - 8K, VR, AV1, ハイレゾ音声などの動画もあるが、計測環境の制約 (画面解像度不足や性能不足) や QoE 計算モデルに於ける制約 (FullHD までの動画を想定したモデル) には注意
 
@@ -185,11 +187,11 @@ http://bbb3d.renderfarming.net/download.html
 - [NHK](https://www.youtube.com/user/NHKonline)
 
 -----
-## ニコニコ動画
+## [ニコニコ動画](https://www.nicovideo.jp/video_top)
 
 
 -----
-## ニコニコ生放送
+## [ニコニコ生放送](https://live.nicovideo.jp/)
 
 
 

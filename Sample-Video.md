@@ -12,7 +12,7 @@ http://bbb3d.renderfarming.net/download.html
 
 ### ライブ配信 (テレビ)
 
-- テレビで適当なチャンネルを選択して再生する
+- [テレビ](https://abema.tv/) で適当なチャンネルを選択して再生する
   - Abema NEWS https://abema.tv/now-on-air/abema-news
   - Abema News / 緊急 https://abema.tv/now-on-air/news-plus
   - Abema Special https://abema.tv/now-on-air/abema-special
@@ -22,7 +22,10 @@ http://bbb3d.renderfarming.net/download.html
 
 ### オンデマンド配信 (ビデオ)
 
-
+- [ビデオ](https://abema.tv/video) で適当な動画を選択して再生する
+  - 「無料」とラベルのついているものはアカウントなしでも視聴可能だが長期間残る動画はあまりない？
+- [Abema 試聴動画](https://abema.tv/video/title/90-1467)
+  - レンタル視聴テスト https://abema.tv/video/episode/90-1467_s0_p1 - 17 秒の試験用動画
 
 -----
 ## [Amazon Prime Video](https://www.amazon.co.jp/gp/video/storefront/)

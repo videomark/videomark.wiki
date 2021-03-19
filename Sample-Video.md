@@ -8,6 +8,32 @@ https://peach.blender.org/
 http://bbb3d.renderfarming.net/download.html
 
 -----
+## [AbemaTV](https://abema.tv/)
+
+
+-----
+## [Amazon Prime Video](https://www.amazon.co.jp/gp/video/storefront/)
+
+
+-----
+## dTV
+
+
+
+-----
+## FOD
+
+
+
+-----
+## NHK オンデマンド
+
+
+
+
+
+
+-----
 ## Paravi
 - 自動再生をオンにして、プレイリスト (タイトル) 最初の動画から再生すればそのリストの動画を順次連続再生可能だが、無限ループ再生やランダム再生する機能は無い。
 - 有料サービスであり、アカウントあたりに同時視聴できるのは 1 クライアント限定となっていることに注意
@@ -53,6 +79,12 @@ http://bbb3d.renderfarming.net/download.html
 ### フジテレビ動画
 今のところ計測対象ではないが計測しやすそうな動画のメモ
 - [フジテレビ: ぼのぼの (ショートアニメ)](https://tver.jp/search/catchup?keyword=%E3%81%BC%E3%81%AE%E3%81%BC%E3%81%AE) - 5 分程度のアニメ。フジテレビなので計測不可
+
+-----
+## TWILIGHT CONCERT
+
+
+
 
 -----
 ## YouTube
@@ -130,3 +162,13 @@ http://bbb3d.renderfarming.net/download.html
 - [Uploads from TED](https://www.youtube.com/playlist?list=UUAuUUnT6oDeKwE6v1NGQxug) - 1080p
 - [首相官邸](https://www.youtube.com/user/kanteijp)
 - [NHK](https://www.youtube.com/user/NHKonline)
+
+-----
+## ニコニコ動画
+
+
+-----
+## ニコニコ生放送
+
+
+

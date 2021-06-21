@@ -20,11 +20,14 @@
 
 ![](https://github.com/videomark/videomark/wiki/images/Extension-SessionID/ExtOptions.png)
 
-* セッション ID を入力して、OK をクリックする。
+* セッション ID を入力して、OK をクリックする。  
+UUID v4 を入力すると「他のセッション ID を入力してください」となる。  
+下記、使用可能なセッション ID の例。  
+example.com  
+`uuidgen -t` で作成した UUID v1
 
 ![](https://github.com/videomark/videomark/wiki/images/Extension-SessionID/SessionID_1.png)
 
-* セッション ID には example.com 等を入力する。
 ![](https://github.com/videomark/videomark/wiki/images/Extension-SessionID/SessionID_2.png)
 
 * プライバシーにあるセッション ID の箇所に、入力した内容が設定される。

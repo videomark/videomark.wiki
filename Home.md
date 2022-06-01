@@ -1,5 +1,4 @@
 # Web VideoMark Wiki
-short url of this page: https://urls.jp/vmw
 
 [Web VideoMark プロジェクト](https://vm.webdino.org/) に関するドキュメント共有のための Wiki です。
 実装コード自体に関しては各リポジトリの README などを参照してください。

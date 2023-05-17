@@ -30,5 +30,5 @@
 
 ![Screenshot from 2023-05-17 13-48-44](https://github.com/videomark/videomark/assets/1730234/12eaef1b-f6be-4689-b0bc-9e1a743a74bd)
 
-* この状態で YouTube 等をみると、設定したセッション ID が使用される。
+* YouTube などの対応している動画配信サービスで視聴すると、ここで設定したセッション ID が計測に使用されます。
 
